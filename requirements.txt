@@ -1,0 +1,13 @@
+google-generativeai
+pymongo
+neo4j
+chromadb
+sentence-transformers
+spacy
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pandas
+tqdm
+pyvis

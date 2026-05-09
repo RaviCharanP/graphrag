@@ -1,0 +1,78 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# ─── Virtual environment ──────────────────────────────────────────────────────
+venv/
+env/
+ENV/
+.venv/
+
+# ─── Environment variables — NEVER commit these ───────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+
+# ─── IDE ──────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ─── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Model cache — too large for GitHub ──────────────────────────────────────
+# HuggingFace models downloaded locally
+.cache/
+models/
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+
+# ─── Database files — don't commit local DB data ─────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# ─── Debug files we created ───────────────────────────────────────────────────
+debugfiles.py
+debug_articles.py
+diagnose_triples.py
+check_rss_quality.py
+domain_scan_results.txt
+test_connections.py
+PROJECT_CODE_BUNDLE.md
+
+# ─── Temporary output files ───────────────────────────────────────────────────
+*.tmp
+*.temp
+outputs/
+
+# ─── OS files ─────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
