@@ -85,12 +85,7 @@ TIER1_FEEDS = [
 # Tier 2: Tech Business News — second priority
 # Business/finance angle on technology
 TIER2_FEEDS = [
-    {
-        "url":    "https://feeds.reuters.com/reuters/technologyNews",
-        "source": "reuters.com",
-        "label":  "Reuters Technology",
-        "tier":   2
-    },
+
     {
         "url":    "https://www.cnbc.com/id/19854910/device/rss/rss.html",
         "source": "cnbc.com",
@@ -103,24 +98,7 @@ TIER2_FEEDS = [
         "label":  "Entrepreneur",
         "tier":   2
     },
-    {
-        "url":    "https://www.businessinsider.com/rss",
-        "source": "businessinsider.com",
-        "label":  "Business Insider",
-        "tier":   2
-    },
-    {
-        "url":    "https://fortune.com/feed/",
-        "source": "fortune.com",
-        "label":  "Fortune",
-        "tier":   2
-    },
-    {
-        "url":    "https://www.theregister.com/headlines.atom",
-        "source": "theregister.com",
-        "label":  "The Register",
-        "tier":   2
-    },
+
 ]
 
 ALL_FEEDS = TIER1_FEEDS + TIER2_FEEDS
